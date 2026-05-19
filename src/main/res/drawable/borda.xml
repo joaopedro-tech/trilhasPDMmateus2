@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<shape xmls:android="https://schemas.android.com/apk/res/android"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xmls="http://schemas.android.com/aapt">
+
+
+
+    <!--cor de fundo-->
+    <solid android:color="#9CA819" />
+
+    <corners android:radius="16dp" />
+
+    <stroke
+        android:width="2dp"
+        android:color="#9CA819"
+        />
+
+
+
+</shape>
+
+
